@@ -1,6 +1,6 @@
 # Forensic Voice Dashboard
 
-A React + Vite application for forensic voice analysis and visualization.
+Forensic Voice Dashboard is a React-based web application built with Vite. It provides a clean interface for displaying forensic voice analysis data, visualizing insights, and helping investigators review and compare audio evidence efficiently.
 
 ## Prerequisites
 
